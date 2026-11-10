@@ -355,10 +355,10 @@ The figure above illustrates the frequency histogram and kernel density estimati
 
 ![Current Volatility vs. Next-Period Absolute Return](outcomes/graphs/volatility_vs_next_return.png)
 
-The scatter plot above maps Current Rolling Volatility ($\sigma_t$) on the horizontal axis against Next-Period Absolute Return ($|r_{t+1}|$) on the vertical axis, utilizing high-frequency Optiver market microstructure data[cite: 14]. The dense clustering near the origin alongside dispersed tail observations captures the predictive temporal dependency between current variance states and subsequent absolute price movements, validating the volatility persistence parameters integrated into the decentralized matching engine.
+The scatter plot above maps Current Rolling Volatility ($\sigma_t$) on the horizontal axis against Next-Period Absolute Return ($|r_{t+1}|$) on the vertical axis, utilizing high-frequency Optiver market microstructure data. The dense clustering near the origin alongside dispersed tail observations captures the predictive temporal dependency between current variance states and subsequent absolute price movements, validating the volatility persistence parameters integrated into the decentralized matching engine.
 
 15. **wap_time_series.png**
 
 ![WAP Time Series (Stock ID: 0, Time Bucket: 109)](outcomes/graphs/wap_time_series.png)
 
-The figure above illustrates the high-frequency intra-bucket time-series evolution of the Weighted Average Price (WAP) across the time sequence (`seconds_in_bucket`) for Stock ID: 0 within Time Bucket: 109[cite: 14]. The blue trajectory captures intraday price discovery dynamics, micro-trends, and liquidity shifts, providing the foundational price series required to compute log returns and realized volatility metrics for the downstream decentralized matching engine.
+The figure above illustrates the high-frequency intra-bucket time-series evolution of the Weighted Average Price (WAP) across the time sequence (`seconds_in_bucket`) for Stock ID: 0 within Time Bucket: 109. The blue trajectory captures intraday price discovery dynamics, micro-trends, and liquidity shifts, providing the foundational price series required to compute log returns and realized volatility metrics for the downstream decentralized matching engine.
