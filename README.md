@@ -191,7 +191,9 @@ graph TD
 
 3. **Personalized Risk & Contract Architecture (`feature_engineering/contract_architect.py`):**
  
-   - Combines microstructure market risk ($\text{Realized Volatility} \times (1 + \vert\text{OFI}\vert)$) with psychological bias scores:
+   - Combines microstructure market risk
+     ($\text{Realized Volatility} \times (1 + \vert\text{OFI}\vert)$)
+     with psychological bias scores:
    
      - **Overconfidence Buffer (`bias > 0.4`):** Dynamically scales hedge ratio by **1.5x** to cushion against over-leveraging.
      - **Frugality Efficiency (`bias < -0.4`):** Optimizes hedge ratio to **0.8x** for cost efficiency.
